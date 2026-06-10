@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Echo Browser</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+  <!-- 🌊 background blobs -->
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+
+  <!-- NAV -->
+  <nav class="nav glass">
+    <div class="logo">Echo</div>
+    <div class="links">
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero glass reveal">
+
+    <!-- 🧊 3D mockup -->
+    <div class="mockup-wrapper">
+      <div class="mockup" id="mockup">
+        <div class="screen">
+          <div class="topbar"></div>
+          <div class="content">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line short"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h1>Echo Browser</h1>
+    <p>A fast, fluid, next-generation browsing experience.</p>
+
+    <button class="btn click-sound" onclick="downloadEcho()">
+      Download Echo
+    </button>
+
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="features">
+
+    <div class="card glass reveal">⚡ Ultra Fast Engine</div>
+    <div class="card glass reveal">🔒 Private & Secure</div>
+    <div class="card glass reveal">🎨 Liquid Glass UI</div>
+
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section id="download" class="download glass reveal">
+    <h2>Get Echo</h2>
+    <p>Windows Beta Available</p>
+  </section>
+
+  <!-- 🔊 click sound -->
+  <audio id="clickSound" src="click.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #05060a;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* 🌊 blobs */
+.blob {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  filter: blur(120px);
+  opacity: 0.5;
+  animation: float 10s infinite ease-in-out;
+}
+
+.b1 { background: #4da3ff; top: 10%; left: 10%; }
+.b2 { background: #9b4dff; top: 60%; left: 70%; animation-delay: 2s; }
+.b3 { background: #00ffd5; top: 30%; left: 40%; animation-delay: 4s; }
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-40px); }
+}
+
+/* 🌫️ glass */
+.glass {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 20px;
+}
+
+/* NAV */
+.nav {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 25px;
+  z-index: 100;
+}
+
+.logo {
+  font-weight: 700;
+}
+
+.links a {
+  margin-left: 20px;
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+}
+
+.links a:hover {
+  color: white;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  margin: 160px auto 60px;
+  padding: 70px;
+  width: 80%;
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 56px;
+}
+
+.hero p {
+  opacity: 0.8;
+  margin-top: 10px;
+}
+
+/* BUTTON */
+.btn {
+  margin-top: 25px;
+  padding: 14px 26px;
+  border: none;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: rgba(255,255,255,0.25);
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 60px;
+  flex-wrap: wrap;
+}
+
+.card {
+  padding: 25px;
+  width: 220px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* DOWNLOAD */
+.download {
+  text-align: center;
+  margin: 80px auto;
+  padding: 60px;
+  width: 70%;
+}
+
+/* 🌫️ scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 🧊 3D mockup */
+.mockup-wrapper {
+  perspective: 1200px;
+  margin-bottom: 30px;
+}
+
+.mockup {
+  width: 320px;
+  height: 200px;
+  margin: auto;
+  transform: rotateX(15deg) rotateY(-15deg);
+  transition: 0.5s;
+}
+
+.mockup:hover {
+  transform: rotateX(0deg) rotateY(0deg) scale(1.05);
+}
+
+.screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(20px);
+  overflow: hidden;
+}
+
+.topbar {
+  height: 25px;
+  background: rgba(255,255,255,0.1);
+}
+
+.content {
+  padding: 15px;
+}
+
+.line {
+  height: 10px;
+  background: rgba(255,255,255,0.2);
+  margin: 10px 0;
+  border-radius: 5px;
+}
+
+.line.short {
+  width: 60%;
+}
